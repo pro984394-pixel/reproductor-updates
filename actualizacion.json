@@ -1,11 +1,6 @@
 {
   "version": "2.0.0",
-  "novedades": "- Listas guardadas\n- Ajuste de volumen de voz", Actualizaciones añadidas
+  "novedades": "- Listas guardadas\n- Ajuste de volumen de voz\n- Actualizaciones añadidas",
   "web_url": "https://pro984394-pixel.github.io/reproductor-updates/reproductor_mp3_con_voz_y_avisos_2_0_0.html",
   "web_filename": "reproductor_mp3_con_voz_y_avisos_2_0_0.html"
 }
-```[cite: 7, 8]
-
-Un par de detalles rápidos:
-* Asegúrate de que el nombre del archivo en `web_url` y `web_filename` coincide exactamente con el que subas a la rama `main` de `reproductor-updates`[cite: 7, 8].
-* Si tienes una APK de la `2.0.0` y quieres que WebIntoApp también la detecte, puedes añadir `apk_url` y `apk_filename` justo debajo[cite: 7, 8].
