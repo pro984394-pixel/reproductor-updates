@@ -1,7 +1,7 @@
 {
   "version": "2.0.1.5.15",
-  "min_version": "2.0.1.5.14",
-  "mantenimiento": true,
+  "min_version": "2.0.1.5.15",
+  "mantenimiento": false,
   "mensaje_mantenimiento": "Error de conexion con MEDIASESSION estamos trabajando para solucionarlo.",
   "mensaje_cierre": "Esta versión ya no está disponible. Actualiza a la última versión.",
   "web_url": "https://pro984394-pixel.github.io/reproductor-updates/reproductor_mp3_con_voz_y_avisos_2_0_1_5_15.html",
