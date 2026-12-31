@@ -1,6 +1,6 @@
 {
   "version": "2.0.1.5.15",
-  "min_version": "2.0.1.5.15",
+  "min_version": "2.0.1.5.16",
   "mantenimiento": false,
   "mensaje_mantenimiento": "Error de conexion con MEDIASESSION estamos trabajando para solucionarlo.",
   "mensaje_cierre": "Esta versión ya no está disponible. Actualiza a la última versión.",
